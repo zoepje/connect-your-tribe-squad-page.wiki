@@ -14,3 +14,12 @@
 * 🛠️ [Bouwen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/3.-Bouwen#-iteratie-2)
 * ⚙️ [Integreren](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/4.-Integreren#-iteratie-2)
 * 📊 [Testen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/5.-Testen#-iteratie-2)
+
+# ➰ Iteratie 3
+* ✍ [Ontwerpen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/2.-Ontwerpen#-iteratie-3)
+* 🛠️ [Bouwen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/3.-Bouwen#-iteratie-3)
+
+# ➰ Iteratie 4
+* 🤔 [Analyseren](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/1.-Analyseren#-iteratie-4)
+* ✍ [Ontwerpen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/2.-Ontwerpen#-iteratie-4)
+* 🛠️ [Bouwen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/3.-Bouwen#-iteratie-4)
