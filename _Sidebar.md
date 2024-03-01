@@ -22,3 +22,5 @@
 * 🤔 [Analyseren](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/1.-Analyseren#-iteratie-4)
 * ✍ [Ontwerpen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/2.-Ontwerpen#-iteratie-4)
 * 🛠️ [Bouwen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/3.-Bouwen#-iteratie-4)
+
+# [Reflextie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflextie)
