@@ -13,7 +13,6 @@
 * ✍ [Ontwerpen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/2.-Ontwerpen#-iteratie-2)
 * 🛠️ [Bouwen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/3.-Bouwen#-iteratie-2)
 * ⚙️ [Integreren](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/4.-Integreren#-iteratie-2)
-* 📊 [Testen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/5.-Testen#-iteratie-2)
 
 # ➰ Iteratie 3
 * ✍ [Ontwerpen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/2.-Ontwerpen#-iteratie-3)
