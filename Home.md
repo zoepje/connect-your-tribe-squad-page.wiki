@@ -4,7 +4,7 @@
 * 🛠️ [Bouwen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/3.-Bouwen)
 * ⚙️ [Integreren](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/4.-Integreren)
 * 📊 [Testen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/5.-Testen)
-* [Reflectie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie)
+* ⏪ [Reflectie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie)
 
 ## Definition of done
 - [x] Je hebt een website voor je squad ontworpen en gemaakt met Node en de WHOIS API
