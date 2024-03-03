@@ -25,4 +25,4 @@
 
 # ⏪ [Reflectie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie)
 * 🗺️ [Roadmap](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie#%EF%B8%8F-roadmap-sprint-7)
-* 🔥 [Kampvuursessie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie#-Kampvuursessie)
+* 🔥 [Kampvuursessie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie#-kampvuursessie)
