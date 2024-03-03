@@ -24,5 +24,5 @@
 * 🛠️ [Bouwen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/3.-Bouwen#-iteratie-4)
 
 # ⏪ [Reflectie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie)
-* 🗺️[Roadmap](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie#-Roadmap-sprint-7)
+* 🗺️ [Roadmap](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie#-Roadmap-sprint-7)
 * 🔥 [Kampvuursessie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie#-Kampvuursessie)
