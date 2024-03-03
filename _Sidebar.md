@@ -23,4 +23,6 @@
 * ✍ [Ontwerpen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/2.-Ontwerpen#-iteratie-4)
 * 🛠️ [Bouwen](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/3.-Bouwen#-iteratie-4)
 
-# [Reflectie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie)
+# ⏪ [Reflectie](https://github.com/zoepje/connect-your-tribe-squad-page/wiki/Reflectie)
+* 
+*
