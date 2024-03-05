@@ -9,45 +9,45 @@
 
 ### Feedback teamleden
 #### Zoë
-**Tops:**
+Tops:
 * Je bent heel goed in de stof en legt dit ook uit aan anderen.
 * Nette en georganiseerde code geschreven Incl comments. Mooi eindresultaat
 *
 
-**Tips:**
+Tips:
 * Misschien de website even testen na een last minute aanpassing.
 * Misschien anderen ook wat meer technische dingen laten doen.
 *
 
 #### Tessa
-**Tops:**
+Tops:
 * Goeie communicatie, ook buiten school. Goeie inzet voor de opdrachten.
 * Al je werk netjes op tijd afgemaakt. Ondanks je niet op school was, ben je wel nog bereikbaar
 *
 
-**Tips:**
+Tips:
 * Misschien toch wat vaker naar school proberen te komen.
 * Wat meer aanwezig zijn op school
 *
 
 #### Shanna
-**Tops:**
+Tops:
 * Netjes gewerkt, goede ideeën opgebracht en mooi eind resultaat geleverd.
 * Zelf uitzoeken hoe we bepaalde code(PokeAPI) kunnen toevoegen. Werk netjes af.
 *
 
-**Tips:**
+Tips:
 * Meer comments bij code zetten
 * Misschien meer uitleg/comments bij de code zetten.
 *
 
 #### Jaymar
-**Tops:**
+Tops:
 * Goeie ideeën en uitwerkingen.
 * Leuke ideeën, en mooi eind resultaat geleverd.
 * Werk netjes af. Zelf uitzoeken hoe we bepaalde code(PokeAPI) kunnen toevoegen.
 
-**Tips:**
+Tips:
 * Meer uitleg geven bij de code
 * Misschien meer uitleg/comments bij de code zetten. Misschien extra testfases implementeren tussen het bouwen door
 * Wat meer comments bij de code.
